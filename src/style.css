@@ -258,7 +258,7 @@ section {
   transition: 0.2s;
 }
 .logo {
-  height: 100px;
+  height: 250px;
   width: auto;
   object-fit: contain;
   display: block;
