@@ -1,0 +1,264 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #202020;
+}
+
+header {
+  background: #ffffff;
+  padding: 22px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid #f9d923;
+}
+
+header h1 {
+  font-size: 25px;
+  font-weight: 800;
+  color: #171717;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #b18b00;
+}
+
+main {
+  padding: 40px 7%;
+}
+
+section {
+  margin-bottom: 35px;
+  padding: 45px 35px;
+  background: #ffffff;
+  border-radius: 8px;
+}
+
+#inicio {
+  background: #f9d923;
+  color: #171717;
+  padding: 90px 45px;
+}
+
+#inicio h2 {
+  font-size: 38px;
+  max-width: 550px;
+  margin-bottom: 18px;
+}
+
+#inicio p {
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+
+#inicio a,
+.produto-card a,
+#contato a {
+  display: inline-block;
+  background: #171717;
+  color: #ffffff;
+  padding: 13px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#inicio a:hover,
+.produto-card a:hover,
+#contato a:hover {
+  background: #444444;
+}
+
+#produtos h2,
+#contato h2 {
+  margin-bottom: 15px;
+}
+
+#produtos > p,
+#contato > p {
+  color: #666666;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.produtos-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.produto-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  border-top: 4px solid #f9d923;
+}
+
+.produto-card span {
+  color: #777777;
+  font-size: 13px;
+}
+
+.produto-card h3 {
+  margin: 14px 0;
+  font-size: 20px;
+}
+
+.produto-card p {
+  color: #666666;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+.produto-card a {
+  font-size: 13px;
+}
+
+#contato {
+  border-top: 4px solid #f9d923;
+  background: #f8f8f8;
+}
+
+@media (max-width: 750px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  main {
+    padding: 20px 4%;
+  }
+
+  #inicio {
+    padding: 60px 25px;
+  }
+
+  #inicio h2 {
+    font-size: 30px;
+  }
+
+  .produtos-container {
+    grid-template-columns: 1fr;
+  }
+}
+.filtros-categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0 30px;
+}
+
+.filtro-btn {
+  background-color: #f1f1f1;
+  color: #222;
+  border: 2px solid #e5b900;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filtro-btn:hover {
+  background-color: #f5c400;
+  color: #111;
+  border-color: #f5c400;
+  transform: translateY(-2px);
+}
+.filtro-btn.ativo {
+  background-color: #f5c400;
+  color: #111;
+  border-color: #d6a900;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+.modal-produto {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-conteudo {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 12px;
+  border-top: 6px solid #f5c400;
+  position: relative;
+}
+
+.modal-conteudo h2 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.modal-conteudo p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.fechar-modal {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  background: #f5c400;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#modal-whatsapp {
+  display: block;
+  background-color: #f5c400;
+  color: #111;
+  text-decoration: none;
+  text-align: center;
+  font-weight: bold;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-top: 25px;
+  transition: 0.2s;
+}
+
+#modal-whatsapp:hover {
+  background-color: #dfb000;
+  transform: translateY(-2px);
+}
