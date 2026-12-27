@@ -257,6 +257,12 @@ section {
   margin-top: 25px;
   transition: 0.2s;
 }
+.logo {
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
 
 #modal-whatsapp:hover {
   background-color: #dfb000;
