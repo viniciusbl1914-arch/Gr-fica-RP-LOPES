@@ -137,7 +137,7 @@ const produtos = [
 
 document.querySelector('#app').innerHTML = `
   <header>
-    <h1>GRÁFICA RP LOPES</h1>
+    <img src="/logo gráfica RP Lopes.png" alt="Gráfica RP Lopes" class="logo">
 
     <nav>
       <a href="#inicio">Início</a>
